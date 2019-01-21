@@ -38,3 +38,12 @@ tar -t -f dist.tar
 where <br/>
 **t, --list** -	List the contents of an archive.<br/>
 **-f, --file=ARCHIVE**	Use archive file (or device) ARCHIVE.
+
+## Adding Files Into Existing Archives
+
+```bash
+$  tar -rv -f dist.tar newfile.txt
+```
+where <br/>
+**r, --append**	 --- Append files to the end of a tar archive
+
