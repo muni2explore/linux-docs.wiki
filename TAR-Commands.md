@@ -36,4 +36,5 @@ tar -cvw -f data.tar data
 tar -t -f dist.tar
 ```
 where <br/>
-**t, --list** -	List the contents of an archive.
+**t, --list** -	List the contents of an archive.<br/>
+**-f, --file=ARCHIVE**	Use archive file (or device) ARCHIVE.
