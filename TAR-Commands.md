@@ -36,4 +36,4 @@ tar -cvw -f data.tar data
 tar -t -f dist.tar
 ```
 where 
-t, --list -	List the contents of an archive.
+**t, --list** -	List the contents of an archive.
