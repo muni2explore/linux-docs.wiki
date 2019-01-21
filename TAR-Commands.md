@@ -35,5 +35,5 @@ tar -cvw -f data.tar data
 ```bash
 tar -t -f dist.tar
 ```
-where 
+where <br/>
 **t, --list** -	List the contents of an archive.
