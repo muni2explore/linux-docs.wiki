@@ -9,9 +9,24 @@ tar [-] A --catenate --concatenate | c --create | d --diff --compare |
 #or 
 
 tar -cvf archive.tar file1
+
+tar -zcvf data.tar data
 ```
 ## Extract
 
 ```bash
 tar -xvf archive.tar 
+```
+
+Where:<br/>
+c :- Create a tar file <br/>
+v :- Verbose mode <br/>
+z :- Gzipped File<br/>
+f :- Use the following tar archive for the operation<br/>
+
+
+You can use “w” option to confirmation before adding every files into archive.
+
+```bash
+tar -cvw -f data.tar data
 ```
