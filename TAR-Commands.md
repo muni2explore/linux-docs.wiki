@@ -30,3 +30,10 @@ You can use “w” option to confirmation before adding every files into archiv
 ```bash
 tar -cvw -f data.tar data
 ```
+
+## Listing added files
+```bash
+tar -t -f dist.tar
+```
+where 
+t, --list -	List the contents of an archive.
