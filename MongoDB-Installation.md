@@ -10,7 +10,7 @@ grep -Hrv ";" /etc/php | grep -E "extension(\s+)?="
 pecl install -f mongodb-1.2
 
 
-https://docs.mongodb.com/ecosystem/drivers/php/
+https://docs.mongodb.com/ecosystem/drivers/php/ <br/>
 https://github.com/mongodb/mongo-php-library
 
 composer require vendor/package:version
