@@ -25,6 +25,8 @@ https://stackoverflow.com/questions/40979377/laravel-homestead-mongo-install-cau
 wire version 0 php mongodb
 
 
+## Set Recursive Permission
+
 To change all the directories to 755 (drwxr-xr-x):
 find /opt/lampp/htdocs -type d -exec chmod 755 {} \;
 To change all the files to 644 (-rw-r--r--):
