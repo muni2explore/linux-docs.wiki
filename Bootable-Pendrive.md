@@ -9,6 +9,11 @@ diskutil list
 ```
 diskutil eraseDisk JHFS+ Transfer disk2
 ```
+
+```
+diskutil unmountDisk /dev/disk2
+```
+
 # Create Bootable Drive
 ```
 sudo dd if=/Users/mayothi/Downloads/ubuntu-18.04.2-desktop-amd64.iso of=/dev/rdisk2 bs=1m
