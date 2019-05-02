@@ -14,6 +14,9 @@ vagrant halt
 vagrant destroy
 ```
 
+[Vagrant Setup Documents](https://gist.github.com/dergachev/3866825)
+
+
 # Inside Vagrant
 ```bash
 lscpu
