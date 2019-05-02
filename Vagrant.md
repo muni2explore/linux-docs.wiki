@@ -60,3 +60,11 @@ vagrant snapshot list
 
 vagrant snapshot restore pre_provision --no-provision
 ```
+
+## Suspend & Resume
+
+```
+vagrant suspend
+
+vagrant resume
+```
