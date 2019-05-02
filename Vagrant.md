@@ -13,7 +13,7 @@ lscpu
 
 vmstat -s
 ```
-
+# Enable GUI for VM
 ```ruby
 config.vm.provider "virtualbox" do |vb|
   #   # Display the VirtualBox GUI when booting the machine
