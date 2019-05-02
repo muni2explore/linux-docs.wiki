@@ -13,6 +13,13 @@ lscpu
 
 vmstat -s
 ```
+## To know vRam
+
+```
+lspci -v -s 00:02.00
+```
+
+
 # Enable GUI for VM
 ```ruby
 config.vm.provider "virtualbox" do |vb|
