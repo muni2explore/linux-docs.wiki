@@ -57,4 +57,6 @@ vagrant box add npde_dev_env node_dev_env.box
 vagrant snapshot save SNAP_NAME
 
 vagrant snapshot list
+
+vagrant snapshot restore pre_provision --no-provision
 ```
