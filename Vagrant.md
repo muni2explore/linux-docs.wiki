@@ -39,3 +39,22 @@ config.vm.provider "virtualbox" do |vb|
   vb.customize ["modifyvm", :id, "--vram", "16"]
 end
 ```
+
+## List box
+```
+vagrant list
+
+# create new box
+vagrant package --vagrantfile vagrant_file/Vagrantfile --output node_dev_env.box
+
+# add newly created boxes to vagrant cache
+vagrant box add npde_dev_env node_dev_env.box
+```
+
+## Take Snapshot
+
+```
+vagrant snapshot save SNAP_NAME
+
+vagrant snapshot list
+```
