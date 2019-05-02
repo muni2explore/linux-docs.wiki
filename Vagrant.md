@@ -3,8 +3,15 @@ vagrant init ubuntu/trusty64
 vagrant up
 vagrant up --provision
 vagrant provision
-vagrant halt
+
 vagrant ssh
+
+# restart for every config changes
+vagrant reload
+
+# Stop and destroy
+vagrant halt
+vagrant destroy
 ```
 
 # Inside Vagrant
