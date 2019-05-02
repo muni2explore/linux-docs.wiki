@@ -13,3 +13,15 @@ lscpu
 
 vmstat -s
 ```
+
+```ruby
+config.vm.provider "virtualbox" do |vb|
+  #   # Display the VirtualBox GUI when booting the machine
+  vb.gui = true
+  #
+  #   # Customize the amount of memory on the VM:
+  vb.memory = "1024"
+  vb.cpus = 2
+  vb.customize ["modifyvm", :id, "--vram", "16"]
+end
+```
