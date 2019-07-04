@@ -73,7 +73,7 @@ vagrant resume
 ```
 
 # Vagrantfile
-```
+```ruby
 # -*- mode: ruby -*-
 # vi: set ft=ruby :
 
@@ -148,7 +148,7 @@ Vagrant.configure("2") do |config|
 end
 ```
 #nginx-install.sh
-```
+```bash
 sudo apt-get update
 sudo apt-get install -y nginx
 ```
