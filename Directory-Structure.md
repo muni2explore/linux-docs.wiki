@@ -1,3 +1,30 @@
+```bash
+# install imagemagick
+brew install imagemagick
+
+brew install tesseract
+
+# Make sure the input image is a grayscale .tif and fairly large. ~500x150 was too small, while ~2000*500 worked very well.
+convert input.png -resize 400% -type Grayscale input.tif
+
+# OCR it. The default language is English. Language codes are 3 chars per man tesseract & this creates output.txt
+tesseract -l eng input.tif output
+```
+
+
+```bash
+#!/bin/sh
+for file in ./*.png; do
+    filename=$(basename -- "$file")
+    filewithoutext="${filename%.*}"
+    echo "$filename  -----" "----- $filewithoutext"
+    convert $file -resize 400% -type Grayscale $filewithoutext.tif
+    tesseract -l eng $filewithoutext.tif $filewithoutext
+    # convert input.png -resize 400% -type Grayscale input.tif
+done
+```
+
+
 Common Directories
 
 |   |   |
