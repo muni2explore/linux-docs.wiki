@@ -112,3 +112,41 @@ Common Directories
 * /opt/acme/web-team
 * /usr/local/acme/web-team
 ```
+
+## Most common directories to Know
+
+```
+> /bin
+> /etc
+> /home
+> /opt
+> /tmp
+> /usr
+> /var 
+```
+
+### What Is the Shell?
+
+- The default interface to Linux
+
+- A program that accepts your commands and
+executes those commands
+
+- Also called a command line interpreter
+
+### Command Line Interface vs a GUI
+
+* The command line is more powerful.
+* There will always be a command line.
+* Server distributions do not include GUIs.
+* Desktop distributions have GUIs and CLIs.
+
+## Prompt
+
+```
+# normal user
+jason@linuxsvr ~]$
+
+# root user
+root@linuxsvr:~]|#
+```
