@@ -87,3 +87,16 @@ Common Directories
 /usr/local/crashplan/log
 ```
 
+```
+
+* /opt/ave/bin
+* /opt/avg/etc
+* /opt/ave/lib
+* /opt/avg/log
+```
+
+```
+* /usr/local/bin/myapp
+* /usr/local/etc/myapp.conf
+* /usr/local/lib/libmyspp.so
+```
