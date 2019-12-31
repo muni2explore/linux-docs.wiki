@@ -150,3 +150,15 @@ jason@linuxsvr ~]$
 # root user
 root@linuxsvr:~]|#
 ```
+
+## Root, the Superuser
+
+* Root Is all powerful.
+* Normal accounts can only do a subset of the
+things root can do.
+* Root access Is typically restricted to system
+administrators.
+* Root access may be required to to Install,
+start, or stop an application.
+* Day to day activities will be performed using a
+normal account.
