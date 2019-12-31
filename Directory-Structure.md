@@ -8,6 +8,12 @@ brew install imagemagick
 
 brew install tesseract
 
+# list available languages
+tesseract --list-langs
+
+# Install more languages
+brew install tesseract-lang
+
 # Make sure the input image is a grayscale .tif and fairly large. ~500x150 was too small, while ~2000*500 worked very well.
 convert input.png -resize 400% -type Grayscale input.tif
 
