@@ -63,3 +63,10 @@ Common Directories
 | /root | The home directory for the root account. |
 | /sbin | System administration binaries. |
 | /selinux | Used todisplay information about SELinux. |
+| <h5> Comprehensive Directory Listing <h5> |
+| /srv | Contains data which is served by the system. |
+| /srv/www | Web server files.|
+| /srv/ftp | FTP files.|
+| /SYS | Used to display and sometimes configure the|
+| devices | Known to the Linux Kernel.|
+| /tmp | Temporary space, typically cleared on reboot.|
