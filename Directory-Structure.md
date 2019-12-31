@@ -100,3 +100,15 @@ Common Directories
 * /usr/local/etc/myapp.conf
 * /usr/local/lib/libmyspp.so
 ```
+
+```
+* /opt/google
+* /opt/google/chrome
+* /opt/google/earth
+```
+
+```
+* /opt/web-team
+* /opt/acme/web-team
+* /usr/local/acme/web-team
+```
