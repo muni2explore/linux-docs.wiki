@@ -77,3 +77,13 @@ Common Directories
 | /usr/sbin | System administration binaries.|
 | /var | Variable data, most notably log files.|
 | /var/log | Log files.|
+
+## Application Directory Structures
+
+```
+/usr/local/crashplan/bin
+/usr/local/crashplan/etc
+/usr/local/crashplan/lib
+/usr/local/crashplan/log
+```
+
