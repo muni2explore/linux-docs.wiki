@@ -1,4 +1,5 @@
 [Tesseract Documents](https://github.com/tesseract-ocr/tesseract/wiki)
+
 [OCR on OS X with tesseract](https://gist.github.com/henrik/1967035)
 
 ```bash
