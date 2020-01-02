@@ -23,7 +23,7 @@ tesseract -l eng input.tif output
 |Section | Meaning |
 |---|---|
 | [THING] | THING is optional. |
-| <THING> | THING is mandatory (required) |
+| &#x3C;THING&#x3E; | THING is mandatory (required) |
 | THING ... |  THING can be repeated (limitlessly) |
 | THING1 or THING2 | Use THING1 OR THING2. Not Both. |
 | THING | [Notice the Italics] Replace THING with whatever is appropriate. |
