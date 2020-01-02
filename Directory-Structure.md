@@ -34,6 +34,29 @@ for file in ./*.png; do
 done
 ```
 
+```bash
+echo 
+cal
+cal 2020 
+cal -y
+# Open terminal shortcut
+# Cmd + Option + T
+# Cmd + d
+# Cmd + l
+
+date
+history
+!3 #(To run previously ran command)
+!! # (To run previous command)
+history -c; history -w; # (Clear Commands History)
+
+# CommandName Options Input
+which cal # (which CommandName)
+man -k which # search command
+man 1 which
+```
+
+
 
 Common Directories
 
