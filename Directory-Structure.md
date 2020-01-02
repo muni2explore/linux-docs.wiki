@@ -20,7 +20,7 @@ convert input.png -resize 400% -type Grayscale input.tif
 # OCR it. The default language is English. Language codes are 3 chars per man tesseract & this creates output.txt
 tesseract -l eng input.tif output
 ```
-[] - optional
+[] - optional <br/>
 <> - mandatory
 
 
