@@ -2,7 +2,7 @@
 
 <object data="https://drive.google.com/file/d/1NdIe-z3x2jUJ0YWPAt9gJ77N98FBu_3L/view" type="application/pdf" width="700px" height="700px">
     <embed src="https://drive.google.com/file/d/1NdIe-z3x2jUJ0YWPAt9gJ77N98FBu_3L/view">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://drive.google.com/file/d/1NdIe-z3x2jUJ0YWPAt9gJ77N98FBu_3L/view">Download PDF</a>.</p>
+        <p> Mastering the Terminal Cheat Sheet: <a href="https://drive.google.com/file/d/1NdIe-z3x2jUJ0YWPAt9gJ77N98FBu_3L/view">Download PDF</a>.</p>
     </embed>
 </object>
 
