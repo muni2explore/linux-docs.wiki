@@ -5,5 +5,5 @@ Build and execute command lines from standard input. It basically **converts inp
 
 ```bash
 date | xargs echo
-cate filestodelete.txt | xargs rm
+cat filestodelete.txt | xargs rm
 ```
